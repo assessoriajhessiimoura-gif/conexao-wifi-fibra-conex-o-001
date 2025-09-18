@@ -44,7 +44,7 @@ const Hero = () => {
               <div className="text-3xl font-bold text-yellow-400 mb-2">1GB</div>
               <div className="text-blue-100">Velocidade até</div>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+            <div className="bg-white/10 backdrop-blur-sm rounded-l000MB p-6">
               <div className="text-3xl font-bold text-yellow-400 mb-2">Wi-Fi 6</div>
               <div className="text-blue-100">Tecnologia inclusa</div>
             </div>
